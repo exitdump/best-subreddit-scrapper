@@ -13,5 +13,15 @@
     },
     "host_permissions": [
         "https://www.reddit.com/*"
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "dashboard.html"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
     ]
 }
